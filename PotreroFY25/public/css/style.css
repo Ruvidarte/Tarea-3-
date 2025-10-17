@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+body{
+    background-color: rgb(224, 218, 212);
+}
+h1{
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h2{
+    color: tan;
+    font-size: 30px;
+    font-family: "Montserrat", sans-serif;
+}    
+.parafo{
+    color: teal;
+    font-size: 18px;
+    font-family: "Libre Baskerville", serif;
+}
+.parafo2{
+    color: rgb(92, 82, 59);
+    font-size: 18px;
+    font-family: "Libre Baskerville", serif;
+}
+.descin{
+    color: rgb(134, 82, 150);
+    font-size: 18px;
+    font-family: "Libre Baskerville", serif;
+}
+.a{
+    color: rgb(50, 82, 51);
+    font-size: 18px;
+    font-family: "Nunito", sans-serif
+}
+.title{
+    color: rgb(58, 42, 97);
+    font-size: 20px;
+    font-family: "Nunito", sans-serif
+}
+.title2{
+    color: rgb(187, 52, 153);
+    font-size: 20px;
+    font-family: "Nunito", sans-serif
+}
+.list{
+    color: rgb(195, 117, 202);
+    font-size: 18px;
+    font-family: "Nunito", sans-serif;
+}
+.list2{
+    color: rgb(147, 95, 231);
+    font-size: 18px;
+    font-family: "Nunito", sans-serif;
+}
